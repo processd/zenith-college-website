@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://127.0.0.1:8000/index.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/about.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/admission.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/programmes.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/gallery.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/news.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/contact.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/downloads.html</loc></url>
+  <url><loc>http://127.0.0.1:8000/faq.html</loc></url>
+</urlset>
